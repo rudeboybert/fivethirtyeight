@@ -55,6 +55,7 @@ Suggests:
     knitr,
     rmarkdown,
     patchwork,
-    fivethirtyeightdata
+    fivethirtyeightdata,
+    testthat
 Additional_repositories: https://fivethirtyeightdata.github.io/drat
 VignetteBuilder: knitr
