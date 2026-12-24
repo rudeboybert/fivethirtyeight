@@ -236,8 +236,8 @@ college_grad_students <- college_grad_students %>%
   rename(
     grad_employed_fulltime_yearround = grad_full_time_year_round,
     nongrad_employed_fulltime_yearround = nongrad_full_time_year_round,
-    grad_p25th = grad_p75,
-    grad_p75th = grad_p25,
+    grad_p25th = grad_p25,
+    grad_p75th = grad_p75,
     nongrad_p25th = nongrad_p25,
     nongrad_p75th = nongrad_p75
   ) %>%
