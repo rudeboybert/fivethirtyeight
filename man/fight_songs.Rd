@@ -12,7 +12,7 @@ A data frame with 65 rows representing college fight songs, and 23 variables:
   \item{song_name}{song title}
   \item{writers}{song author(s)}
   \item{year}{year the song was written; some years are unknown}
-  \item{student_writer}{TRUE if song was written by a student, FALSE if not}
+  \item{student_writer}{TRUE if song was written by a student, FALSE if not, NA if unknown}
   \item{official_song}{TRUE if song is an official fight song according to the university, FALSE if not}
   \item{contest}{TRUE if song was chosen as part of a contest, FALSE if not}
   \item{bpm}{beats per minute}
