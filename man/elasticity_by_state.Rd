@@ -5,10 +5,11 @@
 \alias{elasticity_by_state}
 \title{Political Elasticity Scores}
 \format{
-A dataset with 435 rows representing each state and the District of Columbia and 2 variables
+A dataset with 51 rows representing each state and the District of Columbia and 3 variables
 \describe{
-\item{state}{state}
-\item{pvi_538}{pvi}
+\item{state}{state abbreviation}
+\item{state_name}{state name}
+\item{elasticity}{elasticity score}
 }
 }
 \source{
@@ -22,7 +23,7 @@ This folder contains the data behind the story 'Election Update: The House Distr
 \url{https://fivethirtyeight.com/features/election-update-the-house-districts-that-swing-the-most-and-least-with-the-national-mood/}
 }
 \note{
-I used the full names for all states instead of abbreviations.
+The original dataset only has 2 columns: "state" and "elasticity". I added the full names of all states as "state_name".
 }
 \seealso{
 \code{\link{elasticity_by_district}}
