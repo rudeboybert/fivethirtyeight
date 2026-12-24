@@ -2866,14 +2866,15 @@
 #' This folder contains the data behind the story 'Election Update: The House Districts That Swing The Most (And Least) With The National Mood'
 #' \url{https://fivethirtyeight.com/features/election-update-the-house-districts-that-swing-the-most-and-least-with-the-national-mood/}
 #'
-#' @format A dataset with 435 rows representing each state and the District of Columbia and 2 variables
+#' @format A dataset with 51 rows representing each state and the District of Columbia and 3 variables
 #' \describe{
-#' \item{state}{state}
-#' \item{pvi_538}{pvi}
+#' \item{state}{state abbreviation}
+#' \item{state_name}{state name}
+#' \item{elasticity}{elasticity score}
 #' }
 #'
 #' @source An elasticity score measures how sensitive a state or district it is to changes in the national political environment.
-#' @note I used the full names for all states instead of abbreviations.
+#' @note The original dataset only has 2 columns: "state" and "elasticity". I added the full names of all states as "state_name".
 #' @seealso \code{\link{elasticity_by_district}}
 "elasticity_by_state"
 
