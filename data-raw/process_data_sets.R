@@ -514,7 +514,11 @@ flying <- flying %>%
   mutate(
     # Demographic Info
     age = factor(age, levels = c("18-29", "30-44", "45-60", "> 60"), ordered = TRUE),
+    # The raw file codes the top bracket as "150000"
     household_income = factor(household_income, levels = c(
+      "$0 - $24,999", "$25,000 - $49,999", "$50,000 - $99,999",
+      "$100,000 - $149,999", "150000"
+    ), labels = c(
       "$0 - $24,999", "$25,000 - $49,999", "$50,000 - $99,999",
       "$100,000 - $149,999", "$150,000+"
     ), ordered = TRUE),
