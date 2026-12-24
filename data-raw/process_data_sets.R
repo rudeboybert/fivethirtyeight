@@ -2192,8 +2192,7 @@ fight_songs <- fight_songs %>%
   rename(num_fights = number_fights) %>%
   mutate(
     year = as.numeric(year),
-    conference = ifelse(conference == "Yes", TRUE, FALSE),
-    student_writer = ifelse(student_writer == "Yes", TRUE, FALSE),
+    student_writer = ifelse(student_writer == "Unknown", NA, student_writer == "Yes"),
     official_song = ifelse(official_song == "Yes", TRUE, FALSE),
     contest = ifelse(contest == "Yes", TRUE, FALSE),
     fight = ifelse(fight == "Yes", TRUE, FALSE),
