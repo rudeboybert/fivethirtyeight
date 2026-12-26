@@ -1436,12 +1436,10 @@ usethis::use_data(ahca_polls, overwrite = TRUE)
 # bachelorette ---------------------------------------------------------------------
 bachelorette <- read_csv("data-raw/bachelorette/bachelorette.csv") %>%
   clean_names() %>%
-  mutate_at(vars(starts_with("elimination")), as.factor) %>%
-  mutate_at(vars(starts_with("elimination")), funs(ifelse(. == "<NA>", NA, .))) %>%
-  mutate_at(vars(starts_with("dates")), as.factor) %>%
-  mutate_at(vars(starts_with("dates")), funs(ifelse(. == "<NA>", NA, .))) %>%
+  filter(season != "SEASON") %>%
   mutate(season = as.integer(season)) %>%
-  filter(season != "SEASON")
+  mutate_at(vars(starts_with("elimination")), as.factor) %>%
+  mutate_at(vars(starts_with("dates")), as.factor)
 usethis::use_data(bachelorette, overwrite = TRUE)
 
 # candy-power-rankings -------------------------------------------------------------
